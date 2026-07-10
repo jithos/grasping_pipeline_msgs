@@ -1,5 +1,6 @@
 sensor_msgs/Image rgb
 sensor_msgs/Image depth
+string[] class_names
 ---
 sensor_msgs/RegionOfInterest[] bb_detections
 sensor_msgs/Image[] mask_detections

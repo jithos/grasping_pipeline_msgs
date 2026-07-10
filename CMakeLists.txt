@@ -9,6 +9,7 @@ find_package(catkin REQUIRED
   std_msgs
   vision_msgs
   object_detector_msgs
+  message_generation
 )
 
 ## Generate messages in the 'msg' folder
@@ -26,6 +27,7 @@ add_service_files(
   CallDirectGraspPoseEstimator.srv
   CallMultipleDirectGraspPoseEstimator.srv
   CallObjectDetector.srv
+  CallObjectSegmenter.srv
   CallPoseEstimator.srv
   FetchImages.srv
   FindTablePlanes.srv
